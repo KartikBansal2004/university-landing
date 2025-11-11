@@ -281,17 +281,117 @@ footer {
 }
 
 /* ---------- RESPONSIVE ---------- */
-@media (max-width: 900px) {
-  .hero {
-    flex-direction: column;
-    text-align: center;
+/* ---------- RESPONSIVE DESIGN ENHANCEMENTS ---------- */
+
+/* Tablets and small laptops (max 1024px) */
+@media (max-width: 1024px) {
+  nav {
+    padding: 15px 30px;
+  }
+
+  nav ul {
+    gap: 15px;
   }
 
   .hero-content h1 {
-    font-size: 2.2rem;
+    font-size: 2.4rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
   }
 
   .form-card {
-    margin-top: 30px;
+    max-width: 90%;
+  }
+}
+
+/* Mobile devices (max 768px) */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px 20px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-top: 8px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 50px 8%;
+    min-height: auto;
+  }
+
+  .hero-content {
+    max-width: 100%;
+    margin-bottom: 35px;
+    animation: fadeInUp 0.8s ease;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+    line-height: 1.3;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+    margin: 10px 0 20px;
+  }
+
+  .form-card {
+    width: 100%;
+    max-width: 500px;
+    padding: 25px;
+    margin: 0 auto;
+    animation: fadeInUp 0.8s ease;
+  }
+
+  .lead-form input,
+  .lead-form select {
+    font-size: 1rem;
+  }
+
+  .lead-form button {
+    padding: 14px;
+    font-size: 1rem;
+  }
+
+  footer {
+    font-size: 0.9rem;
+    padding: 20px 10px;
+  }
+}
+
+/* Extra small phones (max 480px) */
+@media (max-width: 480px) {
+  nav .logo {
+    font-size: 1.2rem;
+  }
+
+  .hero-content h1 {
+    font-size: 1.6rem;
+  }
+
+  .hero-content p {
+    font-size: 0.9rem;
+  }
+
+  .form-card {
+    padding: 20px;
+  }
+
+  .lead-form input,
+  .lead-form select {
+    padding: 8px;
+  }
+
+  .lead-form button {
+    padding: 10px;
   }
 }
