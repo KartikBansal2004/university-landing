@@ -1,0 +1,44 @@
+{
+  "uni1": {
+    "university": "Astor Private University",
+    "courses": {
+      "B.Tech Computer Science": {
+        "fee_range": "₹2.5 L – ₹3.2 L per year",
+        "duration": "4 years"
+      },
+      "BBA": {
+        "fee_range": "₹1.2 L – ₹1.6 L per year",
+        "duration": "3 years"
+      },
+      "M.Sc Data Science": {
+        "fee_range": "₹1.8 L – ₹2.0 L per year",
+        "duration": "2 years"
+      }
+    },
+    "placements": {
+      "avg_package": "₹5.2 LPA",
+      "top_recruiters": ["TechCorp", "InfoSys", "FinWave"]
+    }
+  },
+  "uni2": {
+    "university": "Benton Institute of Technology",
+    "courses": {
+      "B.Tech Electronics": {
+        "fee_range": "₹2.0 L – ₹2.8 L per year",
+        "duration": "4 years"
+      },
+      "B.Des": {
+        "fee_range": "₹1.5 L – ₹2.2 L per year",
+        "duration": "4 years"
+      },
+      "MBA": {
+        "fee_range": "₹3.0 L – ₹4.0 L per year",
+        "duration": "2 years"
+      }
+    },
+    "placements": {
+      "avg_package": "₹6.0 LPA",
+      "top_recruiters": ["DesignX", "NanoSoft", "ByteBridge"]
+    }
+  }
+}
